@@ -10,7 +10,7 @@
     </dependency>
     考虑按需对依赖进行增减
 ##将Jcaptcha的Bean加入Spring管理
-    增加spring-jcaptcha.xml配置文件,管理GenericManageableCaptchaService。
+    增加spring-jcaptcha.xml配置文件,管理GenericManageableCaptchaService等。
 ##服务端生成验证码
    调用GenericManageableCaptchaService.getImageChallengeForID(sessionId,request.getLocal())
    返回BufferedImage，并将验证码内容存入到Session中
