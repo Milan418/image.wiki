@@ -9,7 +9,7 @@
 			<artifactId>jcaptcha</artifactId>
 			<version>1.0</version>
 		</dependency>
-    考虑按需对依赖进行增减
+  
 ##将Jcaptcha的Bean加入Spring管理
     增加spring-jcaptcha.xml配置文件。
 ##服务端生成验证码
