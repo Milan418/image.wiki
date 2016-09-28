@@ -12,7 +12,7 @@
 ##将Jcaptcha的Bean加入Spring管理
     增加spring-jcaptcha.xml配置文件。
 ##服务端生成验证码
-   调用GenericManageableCaptchaService.getImageChallengeForID(request.getSession().getId(),request.getLocal())
+   调用GenericManageableCaptchaService.getImageChallengeForID(sessionId,request.getLocal())
    返回BufferedImage，并将验证码内容存入到Session中
 ##服务端验证验证码
-   调用GenericManageableCaptchaService.validateResponseForID(request.getSession().getId(),code)验证
+   调用GenericManageableCaptchaService.validateResponseForID(sessionId,code)验证
