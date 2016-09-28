@@ -7,5 +7,5 @@
  * ## 验证码
    防止恶意破解密码、刷票、暴力破解登录等
 * **Graphics生成验证码**
-* **开源组件Jcaptcha生成验证码**
+* **[SpringMVC整合Jcaptcha](https://github.com/Milan418/image/wiki/SpringMVC%E6%95%B4%E5%90%88Jcaptcha)**
 * **开源组件Kaptcha生成验证码**
