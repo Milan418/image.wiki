@@ -4,10 +4,10 @@
 #SpringMVC中使用Jcaptcha
 ##maven依赖
     <dependency>
-        <groupId>com.octo.captcha</groupId>
-        <artifactId>jcaptcha</artifactId>
-        <version>2.0-alpha-1</version>
+      <groupId>com.octo.captcha</groupId>
+      <artifactId>jcaptcha-all</artifactId>
+      <version>1.0-RC6</version>
     </dependency>
+   考虑按需对依赖进行增减
 ##将Jcaptcha的Bean加入Spring管理
-    增加spring-jcaptcha.xml配置文件，如下：
-
+    增加spring-jcaptcha.xml配置文件。
