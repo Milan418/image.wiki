@@ -3,7 +3,6 @@
 
 #SpringMVC中使用Jcaptcha
 ##maven依赖
-        <!-- 生成图片验证码开源组件Jcaptcha所依赖的包 -->
 		<!-- 生成图片验证码开源组件Jcaptcha所依赖的包 -->
 		<dependency>
 			<groupId>com.octo.captcha</groupId>
@@ -50,7 +49,7 @@
 		</dependency>
   
 ##将Jcaptcha的Bean加入Spring管理
-    增加spring-jcaptcha.xml配置文件,参考[Jcaptcha配置](https://jcaptcha.atlassian.net/wiki/display/general/JCaptcha+and+the+SpringFramework)
+    增加spring-jcaptcha.xml配置文件
 ##服务端生成验证码
    调用captchaService.getImageChallengeForID(sessionId,request.getLocal())
    返回BufferedImage，并将验证码内容存入到Session中
