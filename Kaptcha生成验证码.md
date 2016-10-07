@@ -1,5 +1,4 @@
-###Kaptcha生成验证码
-   Kaptcha是一个非常实用的验证码生成工具，可灵活配置
+    Kaptcha是一个非常实用的验证码生成工具，可灵活配置
 ##Maven配置
       <!-- 生成图片验证码开源组件Kaptcha依赖包  -->
       <!-- https://mvnrepository.com/artifact/com.github.penggle/kaptcha -->
